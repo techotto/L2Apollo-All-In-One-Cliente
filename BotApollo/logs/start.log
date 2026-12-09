@@ -83,3 +83,22 @@
 [2026-11-26 19:14:15] Main=D:\ApolloScript\api-l2coyote\L2ApolloScripts\BotApollo\main.py
 [2026-11-26 19:14:15] Start args="D:\ApolloScript\api-l2coyote\L2ApolloScripts\BotApollo\main.py"
 [2026-11-26 19:14:15] OK PID=28164
+[2026-12-01 22:19:37] where hits: C:\Users\hugor\AppData\Local\Microsoft\WindowsApps\pythonw.exe | C:\Users\hugor\AppData\Local\Python\bin\pythonw.exe | C:\Users\hugor\AppData\Local\Microsoft\WindowsApps\python.exe | C:\Users\hugor\AppData\Local\Python\bin\python.exe | C:\Users\hugor\AppData\Local\Microsoft\WindowsApps\py.exe
+[2026-12-01 22:19:37] Kill anteriores...
+[2026-12-01 22:19:37] Python=C:\Users\hugor\AppData\Local\Python\bin\pythonw.exe
+[2026-12-01 22:19:37] Main=D:\ApolloScript\api-l2coyote\L2ApolloScripts\BotApollo\main.py
+[2026-12-01 22:19:37] Start args="D:\ApolloScript\api-l2coyote\L2ApolloScripts\BotApollo\main.py"
+[2026-12-01 22:19:37] OK PID=37544
+[2026-12-02 23:10:21] where hits: C:\Users\hugor\AppData\Local\Microsoft\WindowsApps\pythonw.exe | C:\Users\hugor\AppData\Local\Python\bin\pythonw.exe | C:\Users\hugor\AppData\Local\Microsoft\WindowsApps\python.exe | C:\Users\hugor\AppData\Local\Python\bin\python.exe | C:\Users\hugor\AppData\Local\Microsoft\WindowsApps\py.exe
+[2026-12-02 23:10:21] Kill anteriores...
+[2026-12-02 23:10:21] Matando Robo PID=37544
+[2026-12-02 23:10:22] Python=C:\Users\hugor\AppData\Local\Python\bin\pythonw.exe
+[2026-12-02 23:10:22] Main=D:\ApolloScript\api-l2coyote\L2ApolloScripts\BotApollo\main.py
+[2026-12-02 23:10:22] Start args="D:\ApolloScript\api-l2coyote\L2ApolloScripts\BotApollo\main.py"
+[2026-12-02 23:10:22] OK PID=8304
+[2026-12-04 22:08:04] where hits: C:\Users\hugor\AppData\Local\Microsoft\WindowsApps\pythonw.exe | C:\Users\hugor\AppData\Local\Python\bin\pythonw.exe | C:\Users\hugor\AppData\Local\Microsoft\WindowsApps\python.exe | C:\Users\hugor\AppData\Local\Python\bin\python.exe | C:\Users\hugor\AppData\Local\Microsoft\WindowsApps\py.exe
+[2026-12-04 22:08:04] Kill anteriores...
+[2026-12-04 22:08:13] Python=C:\Users\hugor\AppData\Local\Python\bin\pythonw.exe
+[2026-12-04 22:08:13] Main=D:\ApolloScript\api-l2coyote\L2ApolloScripts\BotApollo\main.py
+[2026-12-04 22:08:13] Start args="D:\ApolloScript\api-l2coyote\L2ApolloScripts\BotApollo\main.py"
+[2026-12-04 22:08:13] OK PID=19200
