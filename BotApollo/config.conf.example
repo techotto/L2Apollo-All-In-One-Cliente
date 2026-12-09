@@ -49,7 +49,7 @@ IMAGE_FILE=images/imagem.png
 
 # Confianca minima da comparacao: normalmente entre 0.70 e 0.90.
 
-MATCH_THRESHOLD=0.80
+MATCH_THRESHOLD=0.78
 
 
 
