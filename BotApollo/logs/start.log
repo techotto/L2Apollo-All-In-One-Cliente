@@ -108,3 +108,9 @@
 [2026-12-10 22:50:16] Main=D:\ApolloScript\api-l2coyote\L2ApolloScripts\BotApollo\main.py
 [2026-12-10 22:50:16] Start args="D:\ApolloScript\api-l2coyote\L2ApolloScripts\BotApollo\main.py"
 [2026-12-10 22:50:16] OK PID=13564
+[2026-12-11 22:09:50] where hits: C:\Users\hugor\AppData\Local\Microsoft\WindowsApps\pythonw.exe | C:\Users\hugor\AppData\Local\Python\bin\pythonw.exe | C:\Users\hugor\AppData\Local\Microsoft\WindowsApps\python.exe | C:\Users\hugor\AppData\Local\Python\bin\python.exe | C:\Users\hugor\AppData\Local\Microsoft\WindowsApps\py.exe
+[2026-12-11 22:09:50] Kill anteriores...
+[2026-12-11 22:09:51] Python=C:\Users\hugor\AppData\Local\Python\bin\pythonw.exe
+[2026-12-11 22:09:51] Main=D:\ApolloScript\api-l2coyote\L2ApolloScripts\BotApollo\main.py
+[2026-12-11 22:09:51] Start args="D:\ApolloScript\api-l2coyote\L2ApolloScripts\BotApollo\main.py"
+[2026-12-11 22:09:51] OK PID=4988
