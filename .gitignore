@@ -20,3 +20,4 @@ cadastro.ok
 cadastro.ma.ok
 license.lease
 *.remote
+/BotApollo/logs/
