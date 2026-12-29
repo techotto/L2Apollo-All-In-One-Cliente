@@ -8,17 +8,17 @@ MAQUINA NOVA (Git + Python + clone)
 
 COMO OBTER / ATUALIZAR
 - Clone: git clone https://github.com/techotto/L2Apollo-All-In-One-Cliente.git
-- Atualizar: SO atualizar.bat (dois cliques). NAO use git pull
-- O bat detecta quem trava .bin/DLL, mata o processo e sobrescreve o pacote
+- Atualizacao automatica no Start do All-In-One. Nao use git pull.
+- Arquivos em uso? Feche o Adrenaline e inicie de novo.
 - PRESERVA config\ + keys/token/helper
-- Mostra SUCESSO ou FALHOU no final (commit, tamanho do .bin, VERSION.txt)
+- Registro de atualizacoes em .apollo-update\update.log
 - config\ e local; defaults do pacote ficam em config.default\
-- BotApollo\config.conf SOBE no git e SOBRESCREVE no update
-- Se veio em ZIP: baixe o ZIP novo e substitua a pasta (faca backup do config\)
+- BotApollo e distribuido com o pacote completo, fora do update automatico.
+- Se o proprio All-In-One mudar, de Start novamente quando solicitado.
 
 COMO INSTALAR
 1. Extraia/clone esta pasta em qualquer lugar (ex: Documentos\L2Apollo-Cliente)
-2. Rode atualizar.bat uma vez (grava a pasta do pacote para o script)
+2. Mantenha ApolloUpdate.exe na mesma pasta dos BINs.
 3. No Adrenaline, abra o .bin DESTA pasta e rode (Start)
 4. No painel, preencha o CADASTRO (nome, e-mail, WhatsApp; KEY se ja tiver)
 5. Aguarde o suporte liberar - o script libera sozinho
@@ -30,7 +30,7 @@ IMPORTANTE - BaseDir
   C:\Users\Public\L2Apollo\L2Apollo-All-In-One\
 
 COMO USAR (Manager-equal - 2 contas no Adrenaline)
-- Conta 1 (Relog): rode L2Apollo-All-In-One.bin (versao 1.109) - entry Auto Relog
+- Conta 1 (Relog): rode L2Apollo-All-In-One.bin (versao 1.110) - entry Auto Relog
 - Conta 2 (Farm): o entry sobe sozinho o L2Apollo-Core.bin no Iniciar
 - Precisa de 2 entradas na lista Accounts (a 2a pode ficar Off)
 - O Guard precisa estar ativo (bandeja do Windows)
@@ -40,7 +40,7 @@ CONFIGURACAO
 - Auto Relog: config\perfis\<nome>\autorelog.ini (local, nunca CDN)
 - config\ e sua (local). Defaults do pacote: config.default\
 - Ao atualizar, seus INIs NAO sao sobrescritos
-- Ao atualizar, BotApollo\config.conf E sobrescrito (vem do GitHub)
+- O AutoRelog nao altera BotApollo\config.conf
 
 COMO DESINSTALAR
 - Rode desinstalar.bat

@@ -1,5 +1,7 @@
 # Config local do cliente - NAO versionar (cada um tem a sua)
 config/
+/.apollo-update/
+/.apollo-start.exe
 
 # NUNCA versionar fonte ? entregavel so .bin
 *.pas
